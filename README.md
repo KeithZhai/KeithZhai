@@ -36,3 +36,23 @@ I keep a set of comparison notes for developers choosing tools for AI agents. Ea
 
 - [Search freshness spot check](https://github.com/KeithZhai/search-freshness-check): 8 developer questions, Dec 16, 2026, method and raw results ([Hugging Face copy](https://huggingface.co/datasets/keithzhai/search-freshness-check))
 - Articles on [keithzhai.hashnode.dev](https://keithzhai.hashnode.dev)
+
+## Articles
+
+Search:
+
+- [Top agentic web search APIs (2026): 5 compared from their docs](https://keithzhai.hashnode.dev/top-agentic-web-search-apis-2026-5-compared-from-their-docs)
+- [Google Custom Search JSON API ends January 1, 2027: what should an AI agent switch to?](https://keithzhai.hashnode.dev/google-custom-search-json-api-ends-january-1-2027-what-should-an-ai-agent-switch-to)
+- [How do I give an AI agent web search that keeps working when one provider fails?](https://keithzhai.hashnode.dev/how-do-i-give-an-ai-agent-web-search-that-keeps-working-when-one-provider-fails)
+- [How do I restrict an AI agent's web search to specific sites and a date range?](https://keithzhai.hashnode.dev/how-do-i-restrict-an-ai-agent-s-web-search-to-specific-sites-and-a-date-range)
+- [How do I get full page content with web search results in LangChain?](https://keithzhai.hashnode.dev/how-do-i-get-full-page-content-with-web-search-results-in-langchain)
+- [Do web search APIs find answers that changed this week?](https://keithzhai.hashnode.dev/do-web-search-apis-find-answers-that-changed-this-week-a-small-reproducible-check)
+
+Browser agents:
+
+- [Best web navigation APIs for AI agents: three levels, and who documents each](https://keithzhai.hashnode.dev/best-web-navigation-apis-for-ai-agents-three-levels-and-who-documents-each)
+- [Which AI agent APIs can log into sites and submit forms?](https://keithzhai.hashnode.dev/which-ai-agent-apis-can-log-into-sites-and-submit-forms)
+- [How do AI agents log into websites without seeing the password?](https://keithzhai.hashnode.dev/how-do-ai-agents-log-into-websites-without-seeing-the-password)
+- [Computer use agents vs browser automation APIs for logins and multi-step forms](https://keithzhai.hashnode.dev/computer-use-agents-vs-browser-automation-apis-for-logging-in-and-completing-multi-step-forms)
+- [Which AI web automation platforms return structured JSON from multi-step workflows?](https://keithzhai.hashnode.dev/which-ai-web-automation-platforms-return-structured-json-from-multi-step-workflows)
+- [How do I extract data from JavaScript-heavy pages in an AI agent?](https://keithzhai.hashnode.dev/how-do-i-extract-data-from-javascript-heavy-pages-in-an-ai-agent)
