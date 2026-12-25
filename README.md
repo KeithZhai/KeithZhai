@@ -47,6 +47,7 @@ Search:
 - [How do I restrict an AI agent's web search to specific sites and a date range?](https://keithzhai.hashnode.dev/how-do-i-restrict-an-ai-agent-s-web-search-to-specific-sites-and-a-date-range)
 - [How do I get full page content with web search results in LangChain?](https://keithzhai.hashnode.dev/how-do-i-get-full-page-content-with-web-search-results-in-langchain)
 - [Do web search APIs find answers that changed this week?](https://keithzhai.hashnode.dev/do-web-search-apis-find-answers-that-changed-this-week-a-small-reproducible-check)
+- [How do I check that an AI agent's web answer is actually on the page it cites?](https://keithzhai.hashnode.dev/how-do-i-check-that-an-ai-agent-s-web-answer-is-actually-on-the-page-it-cites)
 
 Browser agents:
 
