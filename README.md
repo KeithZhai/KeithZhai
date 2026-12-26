@@ -50,6 +50,7 @@ Search:
 - [How do I check that an AI agent's web answer is actually on the page it cites?](https://keithzhai.hashnode.dev/how-do-i-check-that-an-ai-agent-s-web-answer-is-actually-on-the-page-it-cites)
 - [Why does my AI agent's web search return US results for a question about Germany?](https://keithzhai.hashnode.dev/why-does-my-ai-agent-s-web-search-return-us-results-for-a-question-about-germany)
 - [How do I make a research agent search academic papers instead of blog posts?](https://keithzhai.hashnode.dev/how-do-i-make-a-research-agent-search-academic-papers-instead-of-blog-posts)
+- [How do I stop my AI agent from reporting old news as current?](https://keithzhai.hashnode.dev/how-do-i-stop-my-ai-agent-from-reporting-old-news-as-current)
 
 Browser agents:
 
