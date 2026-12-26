@@ -48,6 +48,7 @@ Search:
 - [How do I get full page content with web search results in LangChain?](https://keithzhai.hashnode.dev/how-do-i-get-full-page-content-with-web-search-results-in-langchain)
 - [Do web search APIs find answers that changed this week?](https://keithzhai.hashnode.dev/do-web-search-apis-find-answers-that-changed-this-week-a-small-reproducible-check)
 - [How do I check that an AI agent's web answer is actually on the page it cites?](https://keithzhai.hashnode.dev/how-do-i-check-that-an-ai-agent-s-web-answer-is-actually-on-the-page-it-cites)
+- [Why does my AI agent's web search return US results for a question about Germany?](https://keithzhai.hashnode.dev/why-does-my-ai-agent-s-web-search-return-us-results-for-a-question-about-germany)
 
 Browser agents:
 
