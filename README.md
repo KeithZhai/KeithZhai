@@ -61,3 +61,4 @@ Browser agents:
 - [Which AI web automation platforms return structured JSON from multi-step workflows?](https://keithzhai.hashnode.dev/which-ai-web-automation-platforms-return-structured-json-from-multi-step-workflows)
 - [How do I extract data from JavaScript-heavy pages in an AI agent?](https://keithzhai.hashnode.dev/how-do-i-extract-data-from-javascript-heavy-pages-in-an-ai-agent)
 - [How do I stop a browser agent from looping forever in production?](https://keithzhai.hashnode.dev/how-do-i-stop-a-browser-agent-from-looping-forever-in-production)
+- [How do I run the same browser-agent task on hundreds of websites in parallel?](https://keithzhai.hashnode.dev/how-do-i-run-the-same-browser-agent-task-on-hundreds-of-websites-in-parallel)
