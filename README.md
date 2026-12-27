@@ -51,6 +51,7 @@ Search:
 - [Why does my AI agent's web search return US results for a question about Germany?](https://keithzhai.hashnode.dev/why-does-my-ai-agent-s-web-search-return-us-results-for-a-question-about-germany)
 - [How do I make a research agent search academic papers instead of blog posts?](https://keithzhai.hashnode.dev/how-do-i-make-a-research-agent-search-academic-papers-instead-of-blog-posts)
 - [How do I stop my AI agent from reporting old news as current?](https://keithzhai.hashnode.dev/how-do-i-stop-my-ai-agent-from-reporting-old-news-as-current)
+- [How do I give Claude Code or Cursor live web search through an MCP server?](https://keithzhai.hashnode.dev/how-do-i-give-claude-code-or-cursor-live-web-search-through-an-mcp-server)
 
 Browser agents:
 
