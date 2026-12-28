@@ -64,3 +64,4 @@ Browser agents:
 - [How do I stop a browser agent from looping forever in production?](https://keithzhai.hashnode.dev/how-do-i-stop-a-browser-agent-from-looping-forever-in-production)
 - [How do I run the same browser-agent task on hundreds of websites in parallel?](https://keithzhai.hashnode.dev/how-do-i-run-the-same-browser-agent-task-on-hundreds-of-websites-in-parallel)
 - [How do I have an AI agent test my web app's user flows from plain-English steps?](https://keithzhai.hashnode.dev/how-do-i-have-an-ai-agent-test-my-web-app-s-user-flows-from-plain-english-steps)
+- [How do I keep a browser agent logged in across runs without putting the password in the prompt?](https://keithzhai.hashnode.dev/how-do-i-keep-a-browser-agent-logged-in-across-runs-without-putting-the-password-in-the-prompt)
