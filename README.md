@@ -52,6 +52,7 @@ Search:
 - [How do I make a research agent search academic papers instead of blog posts?](https://keithzhai.hashnode.dev/how-do-i-make-a-research-agent-search-academic-papers-instead-of-blog-posts)
 - [How do I stop my AI agent from reporting old news as current?](https://keithzhai.hashnode.dev/how-do-i-stop-my-ai-agent-from-reporting-old-news-as-current)
 - [How do I give Claude Code or Cursor live web search through an MCP server?](https://keithzhai.hashnode.dev/how-do-i-give-claude-code-or-cursor-live-web-search-through-an-mcp-server)
+- [How do I write a web search tool that an LLM agent can actually use well?](https://keithzhai.hashnode.dev/how-do-i-write-a-web-search-tool-that-an-llm-agent-can-actually-use-well)
 
 Browser agents:
 
