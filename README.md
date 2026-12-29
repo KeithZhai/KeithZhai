@@ -66,3 +66,4 @@ Browser agents:
 - [How do I run the same browser-agent task on hundreds of websites in parallel?](https://keithzhai.hashnode.dev/how-do-i-run-the-same-browser-agent-task-on-hundreds-of-websites-in-parallel)
 - [How do I have an AI agent test my web app's user flows from plain-English steps?](https://keithzhai.hashnode.dev/how-do-i-have-an-ai-agent-test-my-web-app-s-user-flows-from-plain-english-steps)
 - [How do I keep a browser agent logged in across runs without putting the password in the prompt?](https://keithzhai.hashnode.dev/how-do-i-keep-a-browser-agent-logged-in-across-runs-without-putting-the-password-in-the-prompt)
+- [How do I get an alert when a web page changes in a way that actually matters?](https://keithzhai.hashnode.dev/how-do-i-get-an-alert-when-a-web-page-changes-in-a-way-that-actually-matters)
