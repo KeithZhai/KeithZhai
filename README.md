@@ -68,3 +68,4 @@ Browser agents:
 - [How do I keep a browser agent logged in across runs without putting the password in the prompt?](https://keithzhai.hashnode.dev/how-do-i-keep-a-browser-agent-logged-in-across-runs-without-putting-the-password-in-the-prompt)
 - [How do I get an alert when a web page changes in a way that actually matters?](https://keithzhai.hashnode.dev/how-do-i-get-an-alert-when-a-web-page-changes-in-a-way-that-actually-matters)
 - [How do I let an AI agent read past the first page of search results without flooding its context?](https://keithzhai.hashnode.dev/how-do-i-let-an-ai-agent-read-past-the-first-page-of-search-results-without-flooding-its-context)
+- [What's the difference between an AI browser agent and a browser automation API? The same task, both ways](https://keithzhai.hashnode.dev/what-s-the-difference-between-an-ai-browser-agent-and-a-browser-automation-api-the-same-task-both-ways)
