@@ -54,6 +54,7 @@ Search:
 - [How do I give Claude Code or Cursor live web search through an MCP server?](https://keithzhai.hashnode.dev/how-do-i-give-claude-code-or-cursor-live-web-search-through-an-mcp-server)
 - [How do I write a web search tool that an LLM agent can actually use well?](https://keithzhai.hashnode.dev/how-do-i-write-a-web-search-tool-that-an-llm-agent-can-actually-use-well)
 - [How do I cache web search results in an AI app without serving stale answers?](https://keithzhai.hashnode.dev/how-do-i-cache-web-search-results-in-an-ai-app-without-serving-stale-answers)
+- [How do I compare search APIs on my own queries before choosing one?](https://keithzhai.hashnode.dev/how-do-i-compare-search-apis-on-my-own-queries-before-choosing-one)
 
 Browser agents:
 
@@ -71,3 +72,4 @@ Browser agents:
 - [How do I let an AI agent read past the first page of search results without flooding its context?](https://keithzhai.hashnode.dev/how-do-i-let-an-ai-agent-read-past-the-first-page-of-search-results-without-flooding-its-context)
 - [What's the difference between an AI browser agent and a browser automation API? The same task, both ways](https://keithzhai.hashnode.dev/what-s-the-difference-between-an-ai-browser-agent-and-a-browser-automation-api-the-same-task-both-ways)
 - [How do I make sure a cloud browser session closes when my AI agent crashes?](https://keithzhai.hashnode.dev/how-do-i-make-sure-a-cloud-browser-session-closes-when-my-ai-agent-crashes)
+- [How do I measure a browser agent's reliability on my own tasks before production?](https://keithzhai.hashnode.dev/how-do-i-measure-a-browser-agent-s-reliability-on-my-own-tasks-before-production)
