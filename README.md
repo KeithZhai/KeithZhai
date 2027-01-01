@@ -55,6 +55,7 @@ Search:
 - [How do I write a web search tool that an LLM agent can actually use well?](https://keithzhai.hashnode.dev/how-do-i-write-a-web-search-tool-that-an-llm-agent-can-actually-use-well)
 - [How do I cache web search results in an AI app without serving stale answers?](https://keithzhai.hashnode.dev/how-do-i-cache-web-search-results-in-an-ai-app-without-serving-stale-answers)
 - [How do I compare search APIs on my own queries before choosing one?](https://keithzhai.hashnode.dev/how-do-i-compare-search-apis-on-my-own-queries-before-choosing-one)
+- [How do I log and audit every web search my AI agent makes?](https://keithzhai.hashnode.dev/how-do-i-log-and-audit-every-web-search-my-ai-agent-makes)
 
 Browser agents:
 
