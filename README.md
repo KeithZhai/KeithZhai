@@ -74,3 +74,4 @@ Browser agents:
 - [What's the difference between an AI browser agent and a browser automation API? The same task, both ways](https://keithzhai.hashnode.dev/what-s-the-difference-between-an-ai-browser-agent-and-a-browser-automation-api-the-same-task-both-ways)
 - [How do I make sure a cloud browser session closes when my AI agent crashes?](https://keithzhai.hashnode.dev/how-do-i-make-sure-a-cloud-browser-session-closes-when-my-ai-agent-crashes)
 - [How do I measure a browser agent's reliability on my own tasks before production?](https://keithzhai.hashnode.dev/how-do-i-measure-a-browser-agent-s-reliability-on-my-own-tasks-before-production)
+- [How do I make a browser agent stop and ask a person at a CAPTCHA or 2FA prompt?](https://keithzhai.hashnode.dev/how-do-i-make-a-browser-agent-stop-and-ask-a-person-at-a-captcha-or-2fa-prompt)
